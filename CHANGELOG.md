@@ -4,6 +4,10 @@ All notable changes to `@trebired/uploads` will be documented here.
 
 This project follows semantic versioning once published.
 
+## 0.2.4
+
+- Changed the `@trebired/i18n` dependency to `^0.8.1`, so an application on i18n 0.8 installs one copy instead of two.
+
 ## 0.2.3
 
 - Raised the dependency ranges to the current releases: `@trebired/env` to `^0.2.3`, `@trebired/i18n` to `^0.7.3`, `@trebired/logger-adapter` to `^0.8.2`, `@trebired/result` to `^1.4.1`, `@trebired/utils` to `^0.9.7`.
